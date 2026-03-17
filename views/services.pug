@@ -1,0 +1,26 @@
+extends layout
+
+block content
+  .container
+    h1 Our 
+      span Services
+    p We offer a wide range of services to help your business grow.
+    
+    .services-grid
+      .service-card
+        img(src='/cloud-solutions.jpg', alt='Cloud Solutions', style='width:100%; border-radius:8px; margin-bottom:15px;')
+        h3 Cloud Solutions
+        p Scalable cloud infrastructure and deployment
+      
+      .service-card
+        img(src='/Mobile-apps.jpg', alt='Mobile Apps', style='width:100%; border-radius:8px; margin-bottom:15px;')
+        h3 Mobile Apps
+        p Native and cross-platform mobile applications
+      
+      .service-card
+        img(src='/Web-Development.jpg', alt='Web Development', style='width:100%; border-radius:8px; margin-bottom:15px;')
+        h3 Web Development
+        p Modern, responsive websites built with the latest technologies
+      
+    
+    a.btn(href='/contact') Contact Us
